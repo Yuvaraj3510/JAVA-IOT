@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Register | Modern Interior</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+    <a class="brand" href="index.html">Modern<span>Interior</span></a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+    <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="booking.html">Booking</a><a href="contact.html">Contact</a><a class="active" href="login.html">Login</a><a href="admin.html">Admin</a>
+    </div>
+</nav>
+<section class="section">
+    <div class="section-head">
+        <span class="eyebrow">Account</span>
+        <h1>User registration and login</h1>
+        <p>Demo admin login: admin@moderninterior.com / admin123</p>
+    </div>
+    <div class="grid two">
+        <form class="form-panel" data-api="/api/auth/register" data-success="Registration completed">
+            <h2>Register</h2>
+            <div class="form-grid">
+                <div class="field"><label for="regName">Name</label><input id="regName" name="name" required><span class="error"></span></div>
+                <div class="field"><label for="regEmail">Email</label><input id="regEmail" name="email" type="email" required><span class="error"></span></div>
+                <div class="field"><label for="regPassword">Password</label><input id="regPassword" name="password" type="password" required><span class="error"></span></div>
+                <div class="field"><label for="role">Role</label><select id="role" name="role" required><option>USER</option><option>ADMIN</option></select><span class="error"></span></div>
+            </div>
+            <p><button class="btn" type="submit">Create Account</button></p>
+        </form>
+        <form class="form-panel" data-login>
+            <h2>Login</h2>
+            <div class="form-grid">
+                <div class="field full"><label for="loginEmail">Email</label><input id="loginEmail" name="email" type="email" required><span class="error"></span></div>
+                <div class="field full"><label for="loginPassword">Password</label><input id="loginPassword" name="password" type="password" required><span class="error"></span></div>
+            </div>
+            <p><button class="btn" type="submit">Login</button></p>
+        </form>
+    </div>
+</section>
+<footer class="footer">Modern Interior Design Management System</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

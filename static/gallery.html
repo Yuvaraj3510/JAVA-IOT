@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Modern Interior</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar">
+    <a class="brand" href="index.html">Modern<span>Interior</span></a>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+    <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a class="active" href="gallery.html">Gallery</a><a href="booking.html">Booking</a><a href="contact.html">Contact</a><a href="login.html">Login</a><a href="admin.html">Admin</a>
+    </div>
+</nav>
+<section class="section">
+    <div class="section-head">
+        <span class="eyebrow">Interior Gallery</span>
+        <h1>Browse projects by category</h1>
+        <p>Use the filter controls to explore living rooms, bedrooms, offices, kitchens, and luxury villa concepts.</p>
+    </div>
+    <div class="slider" data-slider>
+        <div class="slide active"><img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1600&q=80" alt="Luxury lounge"><div class="slide-caption"><h3>Layered lounge design</h3><p>Warm woods, sculptural seating, and measured contrast.</p></div></div>
+        <div class="slide"><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1600&q=80" alt="Villa interior"><div class="slide-caption"><h3>Villa living concept</h3><p>Open-plan comfort with a refined material palette.</p></div></div>
+        <div class="slide"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1600&q=80" alt="Kitchen interior"><div class="slide-caption"><h3>Kitchen atelier</h3><p>Stone, brass, and practical storage for daily use.</p></div></div>
+        <div class="slider-controls"><button class="icon-btn" data-prev aria-label="Previous slide">‹</button><button class="icon-btn" data-next aria-label="Next slide">›</button></div>
+    </div>
+</section>
+<section class="section alt">
+    <div class="form-panel" style="box-shadow:none;margin-bottom:24px;max-width:100%;">
+        <div class="field">
+            <label for="gallerySearch">Search Projects</label>
+            <input id="gallerySearch" data-gallery-search placeholder="Search by project name or category">
+            <span class="error"></span>
+        </div>
+    </div>
+    <div data-filters class="filters"></div>
+    <div class="grid three" data-gallery></div>
+</section>
+<footer class="footer">Modern Interior Design Management System</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
